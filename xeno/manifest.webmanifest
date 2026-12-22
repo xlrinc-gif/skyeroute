@@ -1,1 +1,1 @@
-{"name": "Sunstone Route", "short_name": "Xeno Route", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#121212", "theme_color": "#0f0f0f", "icons": [{"src": "icon.png", "sizes": "512x512", "type": "image/png"}]}
+{"name": "Summerlin Route", "short_name": "Xeno Route", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#121212", "theme_color": "#0f0f0f", "icons": [{"src": "icon.png", "sizes": "512x512", "type": "image/png"}]}
